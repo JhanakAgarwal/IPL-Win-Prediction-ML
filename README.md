@@ -42,7 +42,7 @@ The goal is to use historical match data to identify patterns and predict which 
 3. **Model Building**
    - Applied Machine Learning models such as:
      - Logistic Regression
-     - Random Forest (if used)
+     - Random Forest 
    - Train-test split for evaluation
 
 4. **Model Evaluation**
@@ -52,8 +52,7 @@ The goal is to use historical match data to identify patterns and predict which 
 ---
 
 ## 📈 Results
-- Achieved accuracy of around **XX%** (update this with your actual result)
-- Model shows meaningful prediction capability based on match features
+- Achieved accuracy of around **86%**
 
 ---
 
